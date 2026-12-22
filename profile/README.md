@@ -12,7 +12,7 @@ Grafana 경보 → Spring Boot (기록·분석·권한) → LLM 원인 후보
 | 저장소 | 설명 | 기술 |
 |---|---|---|
 | [backend](https://github.com/avg27/backend) | 장애 대응 백엔드 | Java 21 · Spring Boot · PostgreSQL |
-| [grafana-plugin](https://github.com/avg27/grafana-plugin) | 근거 확인·승인 화면 | React · TypeScript · Grafana App Plugin |
+| [frontend](https://github.com/avg27/frontend) | 근거 확인·승인 화면 | React · TypeScript · Grafana App Plugin |
 | [infra](https://github.com/avg27/infra) | 전체 실행 환경 | Docker Compose · Prometheus · Loki |
 | [n8n-workflows](https://github.com/avg27/n8n-workflows) | 승인·복구·알림 연결 | n8n · Discord |
 | [demo-order-service](https://github.com/avg27/demo-order-service) | 장애 데모 대상 | Spring Boot |
