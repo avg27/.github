@@ -17,6 +17,7 @@ Grafana 경보 → Spring Boot (기록·분석·권한) → LLM 원인 후보
 | [n8n-workflows](https://github.com/avg27/n8n-workflows) | 승인·복구·알림 연결 | n8n · Discord |
 | [demo-order-service](https://github.com/avg27/demo-order-service) | 장애 데모 대상 | Spring Boot |
 | [docs](https://github.com/avg27/docs) | 기획서 · ADR · 회의록 | |
+| [claude-plugins](https://github.com/avg27/claude-plugins) | 팀 공용 Claude Code 스킬 | Claude Code 플러그인 |
 
 ## 단계
 
